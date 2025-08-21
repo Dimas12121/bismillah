@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Bootstrap</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+        <img src="https://png.pngtree.com/png-clipart/20200727/original/pngtree-a-infinity-logo-png-image_5332377.jpg" 
+             alt="Logo PunyaDims" width="60" height="48" class="me-2">
+        PunyaDims
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#biodata">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="position-relative text-center text-white d-flex align-items-center" 
+           style="height:100vh; background:url('https://www.shutterstock.com/image-illustration/smooth-flowing-blue-waves-form-600nw-2585114433.jpg') no-repeat center center/cover;">
+    
+    <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-50"></div>
+    
+    <div class="container position-relative">
+      <h1 class="display-2 fw-bold">Halo, Saya Dimas 👋</h1>
+      <p class="lead mb-4">Mahasiswa & Web Developer Enthusiast</p>
+      <a href="#biodata" class="btn btn-primary btn-lg shadow">Lihat Biodata</a>
+    </div>
+  </section>
+
+  <!-- Alert -->
+  <div class="container mt-4">
+    <div class="alert alert-success alert-dismissible fade show shadow-sm" role="alert">
+      Selamat datang di halaman profil modern saya! 🎉
+      <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+  </div>
+
+  <!-- Card Biodata -->
+  <div class="container my-5" id="biodata">
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <div class="card shadow-lg border-0 text-center">
+          <div class="card-body p-4">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxmVnkzNv68t4JkxKdp0DZHktsjFhUKHm03Q&s" 
+                 alt="Foto Profil Dimas" class="rounded-circle mb-3 shadow" width="150" height="150">
+            <h4 class="fw-bold">Dimas Al Ghofiqi</h4>
+            <p class="text-muted">Mahasiswa & Web Developer Enthusiast</p>
+            <hr>
+            <p><strong>Umur:</strong> 19 Tahun</p> 
+            <p><strong>Hobi:</strong> 🛹 Skateboard & 🖥️ Coding</p>
+            <p>“Setiap langkah kecil hari ini adalah pijakan besar menuju masa depan yang gemilang.”</p>
+            <a href="#contact" class="btn btn-primary w-100 shadow-sm">Hubungi Saya</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- About Section -->
+  <div class="container my-5" id="about">
+    <div class="row justify-content-center text-center">
+      <div class="col-md-8">
+        <h2 class="fw-bold mb-3">Tentang Saya</h2>
+        <p class="lead">Saya seorang mahasiswa yang antusias di bidang teknologi web. 
+        Saat ini sedang belajar dan mengembangkan keterampilan di frontend development 
+        menggunakan HTML, CSS, JavaScript, dan framework modern seperti Bootstrap & Tailwind.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <div class="container my-5" id="contact">
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <h2 class="fw-bold text-center mb-4">Hubungi Saya</h2>
+        <form>
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Nama Anda">
+          </div>
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Email Anda">
+          </div>
+          <div class="mb-3">
+            <textarea class="form-control" rows="4" placeholder="Pesan Anda"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary w-100">Kirim</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
